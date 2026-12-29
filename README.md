@@ -232,13 +232,3 @@ ollama pull medgemma2:latest
 
 The current API accepts prompts through URL path variables. Convert prompts to URL-encoded form, and consider a future `POST` JSON endpoint if the application needs to support large prompts, multiline text, or additional request options.
 
-## Security Notes
-
-- Never commit API keys to `application.properties`, source control, or example files.
-- CORS is currently enabled for every origin.
-- There is no authentication or authorization on these endpoints.
-- Do not expose this API directly to the public internet without adding authentication, rate limiting, request validation, provider usage controls, and HTTPS.
-
-## License
-
-No license is currently declared in this repository.
